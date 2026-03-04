@@ -34,13 +34,15 @@ const styles = StyleSheet.create({
   inputContainer: {
     flexDirection: "row",
     alignItems: "center",
-    paddingHorizontal: 35,
+    justifyContent: 'center',
+    width: '100%',
     marginBottom: 35,
+    marginTop: 20,
+    gap: 5,
   },
   input: {
     height: 40,
     width: "80%",
-    margin: 12,
     borderWidth: 1,
     borderRadius: 5,
     padding: 10,

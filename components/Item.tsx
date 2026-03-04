@@ -21,7 +21,7 @@ export function Item({ task, onEdit, onDelete }: Props) {
     return (
       <View style={styles.itemContainer}>
         <TextInput
-          style={styles.input} 
+          style={[styles.input, { outlineStyle: 'none' as any }]} 
           onChangeText={setTaskText}
           value={taskText}
         />
@@ -86,7 +86,7 @@ const styles = StyleSheet.create({
     flex: 1,
     flexDirection: "row",
     justifyContent: "flex-end",
-    gap: 5,
+    gap: 5
   },
   itemButton: {
     height: 50,
@@ -96,6 +96,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
   },
   input: {
-    width: '80%'
+    height: 60,
+    width: '73%',
   }
 });
